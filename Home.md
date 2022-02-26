@@ -1,6 +1,6 @@
---					 ===================================
---					 Copyright © 2022 Relief Development
---					 ===================================
+
+
+
 
 Instructions - Installation
 1. Unzip from "Vehicle Blacklist"
@@ -15,3 +15,4 @@ Instructions - Assistance
 
 
     				 This Script was made by Aidan2køld#6611 DBA Relief Development
+					 Copyright © 2022 Relief Development
