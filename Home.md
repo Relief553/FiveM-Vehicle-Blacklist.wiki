@@ -13,6 +13,5 @@ Instructions - Assistance
 2. Create a support ticket
 3. Wait for assistance
 
---					 ============================
---					 This Script was made by Aidan2køld#6611 DBA Relief Development
---					 ============================
+
+    				 This Script was made by Aidan2køld#6611 DBA Relief Development
